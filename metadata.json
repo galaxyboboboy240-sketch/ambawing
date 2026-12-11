@@ -1,0 +1,6 @@
+{
+  "name": "Toko Segar 3D",
+  "description": "Game simulasi supermarket 3D sudut pandang orang pertama (First-Person) berbasis web menggunakan Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
